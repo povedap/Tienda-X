@@ -1,0 +1,115 @@
+:root {
+  --color-primario: #5fa4b6; 
+  --color-secundario: #ebfcff; 
+  --color-fondo: hsl(183, 84%, 95%); 
+  --color-texto: #212529;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: bold;
+}
+
+#hero {
+  background-color: var(--color-primario);
+  color: white;
+  border-radius: 0.5rem;
+  padding: 3rem 1rem;
+}
+
+#hero .btn {
+  font-weight: bold;
+}
+
+.card {
+  border: none;
+  border-radius: 0.5rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15);
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 1.1rem;
+}
+
+#ventajas i {
+  color: var(--color-primario);
+}
+
+#ventajas h5 {
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+#ventajas p {
+  font-size: 0.95rem;
+}
+
+form label {
+  font-weight: 500;
+}
+
+form .form-control:focus, 
+form .form-select:focus {
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.btn-primary {
+  background-color: var(--color-primario);
+  border-color: var(--color-primario);
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+  border-color: #0a58ca;
+}
+
+footer {
+  background-color: #212529;
+  color: white;
+}
+
+footer a {
+  color: white;
+}
+
+footer a:hover {
+  color: var(--color-secundario);
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  #hero h1 {
+    font-size: 2rem;
+  }
+
+  #hero p {
+    font-size: 1rem;
+  }
+
+  #ventajas i {
+    display: block;
+    margin: 0 auto 0.5rem;
+  }
+}
+
+
+  
